@@ -1,6 +1,7 @@
 <?php
 /**
  * Plugin Name: Woo Impex Pro
+ * Update URI: https://github.com/portallcomua/WooImpEx
  * Version: 2.9.9
  * Author: UAServer
  */
@@ -493,3 +494,5 @@ register_activation_hook(__FILE__, function() {
     }
 });
 ?>
+require_once __DIR__ . '/ua-repo-updater.php';
+new UA_Repo_Updater( __FILE__, 'portallcomua/WooImpEx', 'wooimpex', '2.9.9', 'wooimpex.zip', 'Woo Impex Pro' );
